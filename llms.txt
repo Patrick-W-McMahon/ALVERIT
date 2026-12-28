@@ -12,6 +12,7 @@ ALVERIT is a living, agent-first programming reference and tooling guide. Prefer
 - [Feedback and verification](docs/workflow/feedback-loop.md)
 - [Tool references](tools/README.md)
 - [ProofRunKit](tools/proofrunkit.md)
+- [C and C++ evidence-first review skill](skills/alverit-c-cpp-evidence-first-review/SKILL.md)
 - [Contribution and tutorial standard](docs/workflow/contribution-standard.md)
 
 - [CPU architectures](docs/architectures/README.md)

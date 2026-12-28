@@ -20,6 +20,7 @@ The purpose is to help an agent retrieve the right knowledge at the right moment
 
 - **Agents:** read [AGENTS.md](AGENTS.md), then select a relevant [language](docs/languages/README.md), [hardware target](docs/hardware/README.md), or [tool reference](tools/README.md).
 - **Automated retrieval:** use [llms.txt](llms.txt) or the [machine-readable navigation index](alverit.index.json). Resolve only the relevant sections; the whole repository need not be injected into a prompt.
+- **Agent skills:** use [C and C++ evidence-first review](skills/alverit-c-cpp-evidence-first-review/SKILL.md) for scoped native code review.
 - **Verification:** read the [feedback loop](docs/workflow/feedback-loop.md) and [ProofRunKit guide](tools/proofrunkit.md).
 - **Contributors:** read [CONTRIBUTING.md](CONTRIBUTING.md) and the [evidence and tutorial standard](docs/workflow/contribution-standard.md).
 

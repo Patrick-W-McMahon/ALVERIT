@@ -8,7 +8,8 @@
 2. Read [the language index](docs/languages/README.md) and the one relevant language guide. If hardware-specific, read [hardware profiles](docs/hardware/README.md); never assume an ISA, memory map, ABI or device register.
 3. Read [topic routes](docs/topics/README.md) for specific questions about allocation, algorithms, numerics, concurrency, or optimization, and [tool selection](tools/README.md).
 4. Follow the [feedback loop](docs/workflow/feedback-loop.md). Consider [ProofRunKit](tools/proofrunkit.md) when the project needs reproducible, agent-readable testing.
-5. Consult authoritative specifications or project documentation for uncertainty. Treat this repository's provisional material as a hypothesis, not as a substitute for a language standard.
+5. For C and C++ review, use the task-specific [evidence-first review skill](skills/alverit-c-cpp-evidence-first-review/SKILL.md).
+6. Consult authoritative specifications or project documentation for uncertainty. Treat this repository's provisional material as a hypothesis, not as a substitute for a language standard.
 
 ## Work rules
 

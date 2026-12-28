@@ -58,6 +58,14 @@
       "kind": "external"
     }
   ],
+  "skills": [
+    {
+      "id": "alverit-c-cpp-evidence-first-review",
+      "path": "skills/alverit-c-cpp-evidence-first-review/SKILL.md",
+      "status": "initial-guidance",
+      "languages": ["c", "cpp"]
+    }
+  ],
   "contribution": "docs/workflow/contribution-standard.md",
   "architectures": "docs/architectures/README.md",
   "hardware_profiles": [
