@@ -10,6 +10,8 @@
 - Validate size calculations, narrowing, iterator ranges, alignment, moved-from invariants and threaded access. Keep externally controlled allocation and recursion bounded.
 - Prefer expressive standard library algorithms and types. Avoid a custom container, allocator, concurrency abstraction or library when an existing verified abstraction is sufficient.
 
+- [Verify scope-bound resource lifetime with RAII](../../../tutorials/cpp/verify-scope-bound-resource-lifetime.md): move-only ownership, partial acquisition, exception cleanup and a calibrated regression.
+
 ## Performance
 
 Start with correctness and clear ownership. Inspect allocation frequency, data locality, copying, dispatch, synchronization and the actual workload. Prefer measured changes over micro-optimizations by intuition. Measure a matched baseline and candidate under equivalent builds and inputs; report platform, compiler, flags, warmup, variability and correctness checks. Do not claim an improvement from a single anecdotal timing.

@@ -8,6 +8,7 @@ This directory is intended for concise task-oriented tutorials, not a gallery of
 - [Revision-bound detached UI drafts](architecture/revision-bound-detached-ui-drafts.md) — one owner, coherent snapshots, stale-context rejection and transactional commit; illustrative pseudocode and verification procedure.
 - [Skip idle callback snapshots without changing dispatch semantics](cpp/allocation-free-idle-dispatch.md) — C++17 scoped allocation counters with calibrated reference and verified active/exception controls.
 - [Check allocation-size arithmetic before committing an output](c/checked-size-arithmetic.md) — C17 checked multiplication/addition and transactional output, with 32 verified boundary checks.
+- [Verify scope-bound resource lifetime with RAII](cpp/verify-scope-bound-resource-lifetime.md) — C++17 move-only resource ownership, six verified positive cases and a calibrated exception-path regression.
 
 Planned initial sequences:
 

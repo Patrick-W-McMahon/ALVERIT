@@ -23,6 +23,10 @@ Prefer a proven stable formulation, explicit bounds and verification before tuni
 
 - [Skip idle callback snapshots without changing dispatch semantics](../../tutorials/cpp/allocation-free-idle-dispatch.md): prove the baseline actually allocates, measure scoped deltas, preserve active and exceptional behavior.
 
+## Resource lifetime
+
+- [Verify scope-bound resource lifetime with RAII](../../tutorials/cpp/verify-scope-bound-resource-lifetime.md): deterministic acquire/release observations and exception-safe ownership transfer.
+
 ## State ownership and transactions
 
 - [Revision-bound detached UI drafts](../../tutorials/architecture/revision-bound-detached-ui-drafts.md): one canonical owner, coherent revision snapshots, validated preparation and serialized commit; persistence remains a separate contract.
