@@ -10,6 +10,8 @@
 - Prove size arithmetic before allocating or indexing. Use `size_t` for object extents, check multiplication/addition against the actual limit, and validate signed inputs before conversion.
 - Avoid unchecked pointer arithmetic, use-after-free, uninitialized reads, signed overflow and incorrect format specifiers. Treat raw byte layout, endian order and alignment as explicit serialization decisions.
 
+- [Check allocation-size arithmetic before committing an output](../../../tutorials/c/checked-size-arithmetic.md): portable C17 checked multiplication and addition with verified boundary cases.
+
 ## Resource management patterns
 
 Allocate only what is required and bound externally controlled sizes. Pair every successful allocation or acquisition with exactly one release, even on partial failure. A common C solution is one cleanup path with initially empty resource handles; track which acquisitions succeeded. For `realloc`, do not overwrite the sole owning pointer before checking the return value. Do not pretend a borrow extends the owner's lifetime.

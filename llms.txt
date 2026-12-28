@@ -15,6 +15,7 @@ ALVERIT is a living, agent-first programming reference and tooling guide. Prefer
 - [C and C++ evidence-first review skill](skills/alverit-c-cpp-evidence-first-review/SKILL.md)
 - [Contribution and tutorial standard](docs/workflow/contribution-standard.md)
 
+- [C17 checked allocation-size arithmetic tutorial](tutorials/c/checked-size-arithmetic.md)
 - [C++17 idle callback snapshot allocation tutorial](tutorials/cpp/allocation-free-idle-dispatch.md)
 
 - [CPU architectures](docs/architectures/README.md)

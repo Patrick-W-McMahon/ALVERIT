@@ -19,6 +19,8 @@ Prefer a proven stable formulation, explicit bounds and verification before tuni
 
 ## Allocation and performance
 
+- [Check allocation-size arithmetic before committing an output](../../tutorials/c/checked-size-arithmetic.md): checked count and byte extent arithmetic with unchanged failure output.
+
 - [Skip idle callback snapshots without changing dispatch semantics](../../tutorials/cpp/allocation-free-idle-dispatch.md): prove the baseline actually allocates, measure scoped deltas, preserve active and exceptional behavior.
 
 ## State ownership and transactions
