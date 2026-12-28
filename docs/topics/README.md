@@ -12,3 +12,7 @@ Use these topic routes with the relevant language and hardware guide. Future ent
 | Portability | Language version, ABI, endianness, fixed-width values, feature detection, platform and hardware requirements |
 
 Prefer a proven stable formulation, explicit bounds and verification before tuning. Include counterexamples and failure paths; do not equate a mathematical proof, a passing test, and measured speed. Use [the contribution standard](../workflow/contribution-standard.md) for new entries.
+
+## Initial numerical tutorial
+
+- [Stable softmax and gradient verification](../../tutorials/numerics/stable-softmax.md): max-shifted exponentiation, finite input policy, explicitly bounded arithmetic, and independent gradient checks.

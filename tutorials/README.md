@@ -2,6 +2,10 @@
 
 This directory is intended for concise task-oriented tutorials, not a gallery of demonstrations. Each tutorial must explain when to use a technique, what invariant it preserves, how to verify it, and when it does not apply.
 
+## Available tutorials
+
+- [Stable softmax and gradient verification](numerics/stable-softmax.md) — numerical reasoning and a concrete verification recipe; no bundled executable or performance claim.
+
 Planned initial sequences:
 
 - C: safe bounded buffer ownership and allocation; overflow-aware arithmetic; errors and cleanup; actual CLI/library verification.
