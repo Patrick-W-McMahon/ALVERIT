@@ -6,6 +6,7 @@ This directory is intended for concise task-oriented tutorials, not a gallery of
 
 - [Stable softmax and gradient verification](numerics/stable-softmax.md) — numerical reasoning and a concrete verification recipe; no bundled executable or performance claim.
 - [Revision-bound detached UI drafts](architecture/revision-bound-detached-ui-drafts.md) — one owner, coherent snapshots, stale-context rejection and transactional commit; illustrative pseudocode and verification procedure.
+- [Skip idle callback snapshots without changing dispatch semantics](cpp/allocation-free-idle-dispatch.md) — C++17 scoped allocation counters with calibrated reference and verified active/exception controls.
 
 Planned initial sequences:
 

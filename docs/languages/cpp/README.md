@@ -14,6 +14,8 @@
 
 Start with correctness and clear ownership. Inspect allocation frequency, data locality, copying, dispatch, synchronization and the actual workload. Prefer measured changes over micro-optimizations by intuition. Measure a matched baseline and candidate under equivalent builds and inputs; report platform, compiler, flags, warmup, variability and correctness checks. Do not claim an improvement from a single anecdotal timing.
 
+- [Skip idle callback snapshots without changing dispatch semantics](../../../tutorials/cpp/allocation-free-idle-dispatch.md): a verified C++17 example of scoped allocation measurements and behavioral controls.
+
 ## Verify
 
 Compile and link the real target. Check compiler warnings, static analysis where available, and actual boundary, lifetime, allocation-failure, error and concurrency cases. Use sanitizers on supported configurations; a sanitizer pass is not proof of all memory safety. Preserve old regression cases while introducing new ones. Test the entry point the user actually uses.
