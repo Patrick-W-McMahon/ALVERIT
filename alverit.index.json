@@ -58,5 +58,13 @@
       "kind": "external"
     }
   ],
-  "contribution": "docs/workflow/contribution-standard.md"
+  "contribution": "docs/workflow/contribution-standard.md",
+  "architectures": "docs/architectures/README.md",
+  "hardware_profiles": [
+    {
+      "id": "ti-calculators",
+      "path": "docs/hardware/ti-calculators/README.md",
+      "status": "starter-outline"
+    }
+  ]
 }

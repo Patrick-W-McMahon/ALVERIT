@@ -13,3 +13,6 @@ ALVERIT is a living, agent-first programming reference and tooling guide. Prefer
 - [Tool references](tools/README.md)
 - [ProofRunKit](tools/proofrunkit.md)
 - [Contribution and tutorial standard](docs/workflow/contribution-standard.md)
+
+- [CPU architectures](docs/architectures/README.md)
+- [Z80 reference track](docs/architectures/z80/README.md)

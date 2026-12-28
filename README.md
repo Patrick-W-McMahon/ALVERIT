@@ -31,6 +31,7 @@ The purpose is to help an agent retrieve the right knowledge at the right moment
 | [C++](docs/languages/cpp/README.md) | RAII, value semantics, lifetimes, generic programming, concurrency, performance |
 | [Lua, JavaScript, C#, Java](docs/languages/README.md) | Separate runtime-specific practices and tutorials |
 | [Assembly and TI-Basic](docs/languages/README.md) | ISA-specific learning and calculator programming; foundational topics planned |
+| [CPU architectures](docs/architectures/README.md) | Reusable processor and ISA guidance, separate from device-specific memory and I/O maps |
 | [Hardware targets](docs/hardware/README.md) | 8-bit computing, Commodore, Atari, calculators, PlayStation homebrew, modern CPU/GPU architectures |
 | [Numerics, memory and performance](docs/topics/README.md) | Reusable mathematical techniques, resource management, profiling and safety |
 | [Tools](tools/README.md) | Existing tools, including ProofRunKit, and future ALVERIT-native tooling |
