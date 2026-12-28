@@ -1,0 +1,14 @@
+# Cross-language engineering topics
+
+Use these topic routes with the relevant language and hardware guide. Future entries will capture transferable lessons from reviewed engineering work, not publish private project code.
+
+| Topic | Questions to answer |
+|---|---|
+| Mathematics and numerics | Algorithm, units, precision, stability, overflow, edge values, numerical reference and tolerance |
+| Memory and ownership | Owner, borrower, allocation budget, aliasing, alignment, lifetime, cancellation, cleanup and failure recovery |
+| Data structures and algorithms | Invariants, complexity, bounded inputs, ordering and locality |
+| Concurrency | Sharing, synchronization, ownership, cancellation, deterministic outcome and race tests |
+| Performance | Baseline, workload, compiler and flags, profiling, resource measurements, correctness comparison |
+| Portability | Language version, ABI, endianness, fixed-width values, feature detection, platform and hardware requirements |
+
+Prefer a proven stable formulation, explicit bounds and verification before tuning. Include counterexamples and failure paths; do not equate a mathematical proof, a passing test, and measured speed. Use [the contribution standard](../workflow/contribution-standard.md) for new entries.

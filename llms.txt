@@ -1,0 +1,15 @@
+# ALVERIT
+> Agent Language Verification, Education, Reference, Instruction, and Tooling.
+
+ALVERIT is a living, agent-first programming reference and tooling guide. Prefer project-specific constraints and authoritative sources over generic advice. Retrieve only relevant material.
+
+## Start
+- [Agent instructions](AGENTS.md)
+- [Navigation index](alverit.index.json)
+- [Language tracks](docs/languages/README.md)
+- [Hardware tracks](docs/hardware/README.md)
+- [Topic index](docs/topics/README.md)
+- [Feedback and verification](docs/workflow/feedback-loop.md)
+- [Tool references](tools/README.md)
+- [ProofRunKit](tools/proofrunkit.md)
+- [Contribution and tutorial standard](docs/workflow/contribution-standard.md)

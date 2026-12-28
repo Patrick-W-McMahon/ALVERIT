@@ -1,0 +1,13 @@
+# Agent-first tutorials
+
+This directory is intended for concise task-oriented tutorials, not a gallery of demonstrations. Each tutorial must explain when to use a technique, what invariant it preserves, how to verify it, and when it does not apply.
+
+Planned initial sequences:
+
+- C: safe bounded buffer ownership and allocation; overflow-aware arithmetic; errors and cleanup; actual CLI/library verification.
+- C++: RAII resource ownership; non-owning views and lifetimes; robust value types; concurrency and measured data-layout choices.
+- Assembly and hardware: multi-byte mathematics; register and memory constraints; screen access; chip I/O; timing-aware validation.
+- Lua, JavaScript, C#, Java and TI-Basic: runtime- or model-specific fundamentals.
+- Cross-language tooling: compiler diagnostics, ProofRunKit, source audit, reproducible configuration, and evidence-based optimization.
+
+Start with [the language index](../docs/languages/README.md) and [the tutorial standard](../docs/workflow/contribution-standard.md). Planned items are not completed or tested tutorials; contributions should turn them into actual concise, reviewed and evidence-backed lessons.

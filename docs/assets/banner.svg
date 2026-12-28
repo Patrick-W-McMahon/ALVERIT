@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+<title id="title">ALVERIT</title><desc id="desc">Agent Language Verification, Education, Reference, Instruction, and Tooling. Learn, build, verify, refine.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101827"/><stop offset=".55" stop-color="#172b3c"/><stop offset="1" stop-color="#132038"/></linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#45e0d0"/><stop offset="1" stop-color="#79a9ff"/></linearGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#9ad6ff" stroke-opacity=".07"/></pattern>
+</defs>
+<rect width="1200" height="360" rx="28" fill="url(#bg)"/><rect width="1200" height="360" rx="28" fill="url(#grid)"/>
+<rect x="2" y="2" width="1196" height="356" rx="27" fill="none" stroke="#4e718a" stroke-opacity=".65"/>
+<g transform="translate(58 72)">
+ <path d="M104 0 207 59v119l-103 60L0 178V59Z" fill="#132d40" stroke="url(#accent)" stroke-width="3.5"/>
+ <path d="M39 170 104 45l65 125M64 122h80" fill="none" stroke="url(#accent)" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="m91 156 11 14 37-43" fill="none" stroke="#e4fff9" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g font-family="Segoe UI, Arial, sans-serif">
+ <text x="305" y="146" font-size="86" font-weight="800" fill="#f3fbff" letter-spacing="7">ALVERIT</text>
+ <text x="309" y="191" font-size="25" font-weight="600" fill="#64e2d4">Agent-first programming knowledge and tooling</text>
+ <text x="310" y="232" font-size="17" fill="#c8d8ec">LANGUAGE VERIFICATION  ·  EDUCATION  ·  REFERENCE  ·  INSTRUCTION  ·  TOOLING</text>
+ <text x="310" y="286" font-size="20" font-weight="600" fill="#91baff" letter-spacing="2">LEARN</text><circle cx="410" cy="279" r="3" fill="#5ee1cc"/>
+ <text x="431" y="286" font-size="20" font-weight="600" fill="#91baff" letter-spacing="2">BUILD</text><circle cx="530" cy="279" r="3" fill="#5ee1cc"/>
+ <text x="551" y="286" font-size="20" font-weight="600" fill="#91baff" letter-spacing="2">VERIFY</text><circle cx="666" cy="279" r="3" fill="#5ee1cc"/>
+ <text x="687" y="286" font-size="20" font-weight="600" fill="#91baff" letter-spacing="2">REFINE</text>
+</g>
+</svg>

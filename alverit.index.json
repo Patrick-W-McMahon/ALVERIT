@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "project": "ALVERIT",
+  "audience": "coding-agents",
+  "entrypoint": "AGENTS.md",
+  "notes": "Initial living reference; status is documentation maturity, not compiled or tested capabilities.",
+  "languages": [
+    {
+      "id": "c",
+      "guide": "docs/languages/c/README.md",
+      "status": "initial-guidance"
+    },
+    {
+      "id": "cpp",
+      "guide": "docs/languages/cpp/README.md",
+      "status": "initial-guidance"
+    },
+    {
+      "id": "lua",
+      "guide": "docs/languages/lua/README.md",
+      "status": "starter-outline"
+    },
+    {
+      "id": "javascript",
+      "guide": "docs/languages/javascript/README.md",
+      "status": "starter-outline"
+    },
+    {
+      "id": "csharp",
+      "guide": "docs/languages/csharp/README.md",
+      "status": "starter-outline"
+    },
+    {
+      "id": "java",
+      "guide": "docs/languages/java/README.md",
+      "status": "starter-outline"
+    },
+    {
+      "id": "assembly",
+      "guide": "docs/languages/assembly/README.md",
+      "status": "starter-outline"
+    },
+    {
+      "id": "ti-basic",
+      "guide": "docs/languages/ti-basic/README.md",
+      "status": "starter-outline"
+    }
+  ],
+  "hardware": "docs/hardware/README.md",
+  "topics": "docs/topics/README.md",
+  "workflow": "docs/workflow/feedback-loop.md",
+  "tutorials": "tutorials/README.md",
+  "tools": [
+    {
+      "name": "ProofRunKit",
+      "guide": "tools/proofrunkit.md",
+      "repository": "https://github.com/Patrick-W-McMahon/ProofRunKit",
+      "kind": "external"
+    }
+  ],
+  "contribution": "docs/workflow/contribution-standard.md"
+}
