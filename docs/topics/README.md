@@ -16,3 +16,7 @@ Prefer a proven stable formulation, explicit bounds and verification before tuni
 ## Initial numerical tutorial
 
 - [Stable softmax and gradient verification](../../tutorials/numerics/stable-softmax.md): max-shifted exponentiation, finite input policy, explicitly bounded arithmetic, and independent gradient checks.
+
+## State ownership and transactions
+
+- [Revision-bound detached UI drafts](../../tutorials/architecture/revision-bound-detached-ui-drafts.md): one canonical owner, coherent revision snapshots, validated preparation and serialized commit; persistence remains a separate contract.
