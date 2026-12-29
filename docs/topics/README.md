@@ -13,9 +13,11 @@ Use these topic routes with the relevant language and hardware guide. Future ent
 
 Prefer a proven stable formulation, explicit bounds and verification before tuning. Include counterexamples and failure paths; do not equate a mathematical proof, a passing test, and measured speed. Use [the contribution standard](../workflow/contribution-standard.md) for new entries.
 
-## Initial numerical tutorial
+## Initial numerical tutorials
 
 - [Stable softmax and gradient verification](../../tutorials/numerics/stable-softmax.md): max-shifted exponentiation, finite input policy, explicitly bounded arithmetic, and independent gradient checks.
+
+- [Bound numerical work before committing a result](../../tutorials/numerics/bounded-numerical-work.md): logical work and payload budgets, finite arithmetic, cooperative cancellation and unchanged output on refusal.
 
 ## Allocation and performance
 

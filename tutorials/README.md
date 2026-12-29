@@ -14,6 +14,8 @@ This directory is intended for concise task-oriented tutorials, not a gallery of
 
 - [Compose object hierarchies with typed, instance-local references](architecture/compose-typed-object-hierarchies.md) — separate instance maps, incarnation-qualified handles, and transactional hierarchy construction; illustrative verification cases only.
 
+- [Bound numerical work before committing a result](numerics/bounded-numerical-work.md) — checked work and payload admission, finite narrowing and transactional numerical output; hand-checked illustrative cases only.
+
 Planned initial sequences:
 
 - C: safe bounded buffer ownership and allocation; overflow-aware arithmetic; errors and cleanup; actual CLI/library verification.
