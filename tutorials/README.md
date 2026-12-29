@@ -12,6 +12,8 @@ This directory is intended for concise task-oriented tutorials, not a gallery of
 
 - [Validate provider identity before committing state](architecture/validate-provider-identity.md) — distinct provider intent, transactional admission and once-only activation; illustrative verification cases only.
 
+- [Compose object hierarchies with typed, instance-local references](architecture/compose-typed-object-hierarchies.md) — separate instance maps, incarnation-qualified handles, and transactional hierarchy construction; illustrative verification cases only.
+
 Planned initial sequences:
 
 - C: safe bounded buffer ownership and allocation; overflow-aware arithmetic; errors and cleanup; actual CLI/library verification.

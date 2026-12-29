@@ -32,3 +32,5 @@ Prefer a proven stable formulation, explicit bounds and verification before tuni
 - [Revision-bound detached UI drafts](../../tutorials/architecture/revision-bound-detached-ui-drafts.md): one canonical owner, coherent revision snapshots, validated preparation and serialized commit; persistence remains a separate contract.
 
 - [Validate provider identity before committing state](../../tutorials/architecture/validate-provider-identity.md): stable identifiers, explicit None, provider admission, and separate activation; proposed verification procedure.
+
+- [Compose object hierarchies with typed, instance-local references](../../tutorials/architecture/compose-typed-object-hierarchies.md): distinct identity domains, typed reference remapping, and atomic instance admission; proposed verification procedure.
