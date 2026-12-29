@@ -72,6 +72,12 @@
       "languages": ["c", "cpp"]
     },
     {
+      "id": "alverit-c-cpp-toolchain-verification",
+      "path": "skills/alverit-c-cpp-toolchain-verification/SKILL.md",
+      "status": "initial-guidance",
+      "languages": ["c", "cpp"]
+    },
+    {
       "id": "alverit-android-app-verification",
       "path": "skills/alverit-android-app-verification/SKILL.md",
       "status": "initial-guidance",

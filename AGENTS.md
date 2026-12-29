@@ -9,7 +9,8 @@
 3. Read [topic routes](docs/topics/README.md) for specific questions about allocation, algorithms, numerics, concurrency, or optimization, and [tool selection](tools/README.md).
 4. Follow the [feedback loop](docs/workflow/feedback-loop.md). Consider [ProofRunKit](tools/proofrunkit.md) when the project needs reproducible, agent-readable testing.
 5. For C and C++ review, use the task-specific [evidence-first review skill](skills/alverit-c-cpp-evidence-first-review/SKILL.md). For Windows-host WSL setup or development/testing, use [WSL development and testing](skills/alverit-wsl-development-test/SKILL.md); do not apply it on native Linux or macOS. For Android app setup or testing, select [Android app setup and verification](skills/alverit-android-app-verification/SKILL.md); load only relevant stages and use the approved test target.
-6. Consult authoritative specifications or project documentation for uncertainty. Treat this repository's provisional material as a hypothesis, not as a substitute for a language standard.
+6. For compiler, target architecture, SDK or link/run evidence, select [C/C++ toolchain verification](skills/alverit-c-cpp-toolchain-verification/SKILL.md); never silently substitute a target or toolchain.
+7. Consult authoritative specifications or project documentation for uncertainty. Treat this repository's provisional material as a hypothesis, not as a substitute for a language standard.
 
 ## Work rules
 
