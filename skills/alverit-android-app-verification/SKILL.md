@@ -1,0 +1,22 @@
+---
+name: alverit-android-app-verification
+description: Set up, build, troubleshoot, and verify an authorized Android application with its Gradle wrapper, Android SDK, a dedicated emulator or an explicitly approved physical test device. Use for Android development and test workflows, not general phone administration or accessing personal device data.
+---
+
+# Android app setup and verification
+
+**Initial guidance.** Local metadata inspection confirmed installed Android Studio/SDK tooling and an AVD configuration, not executable readiness. Source and synthetic workflow review only; no emulator, device or application test was executed for this skill.
+
+Use the application's existing toolchain and build structure. Do not equate a successful compilation, APK installation, launch, local unit test, or instrumented test with any of the other outcomes.
+
+**Read by stage, not all at once.** Load only the relevant reference sections for the current work: toolchain/build for setup, device selection/deployment for device operations, tests/evidence/cleanup for verification. Local-only work skips device guidance and device operations. Before each action, read the applicable safety, admission and stopping rules; do not preload all references or their external links.
+
+1. **Scope the task.** Identify the repository, requested change, module, build variant, and test target. Prefer a disposable development emulator with synthetic app data. Physical device consent must identify the actual owned test device, Android user/profile, and intended app/test; a connected device, existing debugging authorization, or paired workstation alone is not permission to access it.
+2. **Admit the toolchain before building.** Inspect the existing wrapper, Android Gradle Plugin (AGP), Java runtime requirement, SDK levels, dependency sources, test source sets, and configured SDK location. Read [Toolchain and build](references/toolchain-and-build.md) for setup, version mismatches, and offline builds. Preserve existing version choices unless migration is requested.
+3. **Select exactly one target.** Use an already configured, approved emulator or follow [Device selection and deployment](references/device-selection-and-deployment.md). Stop on an ambiguous, unauthorized, offline or replaced device. Never infer the target from enumeration order. Confirm package identity, signing/update compatibility, approved Android user/profile, and any cross-profile impact before installation or testing. Use a connected Gradle test task only when exactly one eligible, authorized device is guaranteed for the entire run; otherwise use explicit selected-target instrumentation. Run an approved multi-device matrix as separate single-target runs.
+4. **Run the appropriate checks.** Start with focused local tests, then actual device tests where needed and authorized. Read [Tests, evidence and cleanup](references/tests-evidence-and-cleanup.md). Keep an explicit test matrix and distinguish failed, skipped, not run, and observed pass. If a project has no instrumented tests, report that gap instead of treating an empty run as success.
+5. **Report evidence.** Record the exact source revision, build variant, relevant tool/API/ABI versions, sanitized test identity and outcome, and known limitations. Use [ProofRunKit](../../tools/proofrunkit.md) when it can collect real task results without weakening coverage; retain native reports until equivalent coverage is established.
+
+## Safety and stopping conditions
+
+Do not install SDKs/drivers, change virtualization or security settings, download dependencies, alter signing credentials, pair a physical device, overwrite app data, uninstall packages, or reset a device without authorization covering that action. Do not obtain personal messages, photos, contacts, accounts, notifications, credentials, unrelated app data, or broad device backups. Restrict logs and screenshots to the owned app/test scope and redact private information before saving or sharing. Stop and preserve evidence if device identity changes, authorization is lost, a command times out, or results no longer match the expected package/variant. Host command exit does not prove device-side instrumentation or owned Gradle/process settlement. Verify those independently through scoped evidence before retrying or starting another run; if settlement is unresolved, HOLD. Never reset shared ADB, terminate unrelated processes, switch devices, or retry destructive actions to get a passing result.
