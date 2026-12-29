@@ -18,6 +18,8 @@ This directory is intended for concise task-oriented tutorials, not a gallery of
 
 - [Diagnose security-product interruptions during builds and tests](workflow/diagnose-security-product-build-interruptions.md) — separate startup and test timing, correlate security events, preserve safeguards; illustrative cases only.
 
+- [Own allocations and resources through failure and shutdown](memory/ownership-failure-shutdown.md) — paired ownership, partial failure, orderly worker teardown and leak evidence; illustrative cases only.
+
 Planned initial sequences:
 
 - C: safe bounded buffer ownership and allocation; overflow-aware arithmetic; errors and cleanup; actual CLI/library verification.

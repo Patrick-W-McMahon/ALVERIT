@@ -29,6 +29,8 @@ Prefer a proven stable formulation, explicit bounds and verification before tuni
 
 - [Verify scope-bound resource lifetime with RAII](../../tutorials/cpp/verify-scope-bound-resource-lifetime.md): deterministic acquire/release observations and exception-safe ownership transfer.
 
+- [Own allocations and resources through failure and shutdown](../../tutorials/memory/ownership-failure-shutdown.md): matching ownership/release contracts, deterministic cleanup and sanitizer limitations; proposed verification procedure.
+
 ## State ownership and transactions
 
 - [Revision-bound detached UI drafts](../../tutorials/architecture/revision-bound-detached-ui-drafts.md): one canonical owner, coherent revision snapshots, validated preparation and serialized commit; persistence remains a separate contract.
