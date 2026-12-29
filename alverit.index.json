@@ -78,6 +78,12 @@
       "languages": ["c", "cpp"]
     },
     {
+      "id": "alverit-docker-container-verification",
+      "path": "skills/alverit-docker-container-verification/SKILL.md",
+      "status": "initial-guidance",
+      "languages": ["c", "cpp"]
+    },
+    {
       "id": "alverit-android-app-verification",
       "path": "skills/alverit-android-app-verification/SKILL.md",
       "status": "initial-guidance",

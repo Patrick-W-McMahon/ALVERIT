@@ -1,0 +1,20 @@
+---
+name: alverit-docker-container-verification
+description: Set up or reuse Docker Desktop or Docker Engine and verify an authorized application in a bounded test container on Windows, Linux, or macOS. Use for local container development and testing, not production administration or unrestricted host access.
+---
+
+# Docker setup and container verification
+
+**Preflight HOLD:** unresolved prior timeout, unknown ownership or unverified host/daemon settlement blocks daemon probes, staging and new work. Use only existing scoped evidence and specifically approved settlement on the original verified target; do not try a different context.
+
+Read only the reference sections needed for the active stage: [Setup and target](references/setup-and-target.md) for platform, installation, authentication and context admission; [Container testing](references/container-testing.md) for image admission, isolation, results and cleanup. Read the applicable safety rules before each action; skip setup if the existing runtime is admitted. Do not preload references or their external links.
+
+1. **Identify the real execution target.** Record actual computer, host OS/architecture, requested container platform, installed client/runtime metadata and the intended local daemon/context. Docker Desktop Linux containers run in a Linux VM; a Linux container passing on Windows/macOS is not a native Windows/macOS test. Do not infer Linux versus Windows container mode or architecture from the host.
+2. **Admit existing tooling first.** Inspect project Dockerfile, Compose, CI/test instructions and relevant settings as source before executing. Verify locality, explicit context and sanitized override/builder metadata without contacting the daemon first. Only after approval for that exact target, query client/server versions and container OS/architecture. Stop on ambiguity or a remote/unapproved target. Install or start Docker, accept license terms, authenticate, enable virtualization or change permissions only within approved scope. Give the owner a visible, usable private prompt for login or elevation; never ask for or capture their secret.
+3. **Choose the smallest test.** Reuse a reviewed, exact-platform cached image pinned by digest when available. Record source revision, image and actual platform identity, compiler/runtime versions and expected test IDs/count. Inspect the image entrypoint and test/build code. A missing cached image, dependency or unsupported platform is a blocker; do not silently pull, emulate, install or transfer source.
+4. **Constrain the run.** Use a uniquely identified test-owned container on the admitted daemon, with no network, minimal read-only input, isolated bounded output, non-root user and default security isolation where supported. Apply CPU, RAM, process, disk/log and time budgets before launch. No broad host mounts, privileged mode, engine socket, host namespaces, credentials, GPU/device access or security/group changes. If required restrictions cannot be verified on the chosen backend, HOLD rather than weaken them.
+5. **Verify behavior, not startup.** Preserve exact fresh per-test reports and container outcome separately from the host invocation outcome. Missing, zero, stale or unexpected results are not a pass. Use [ProofRunKit](../../tools/proofrunkit.md) when it can preserve actual coverage and lifecycle evidence; otherwise keep existing native tests. Never claim host-native, GPU, other architectures or production readiness from a container-only result.
+
+## Stop and clean up
+
+Stop on changed context/identity, blocked approval, unsupported isolation, timeout, disconnect, or result mismatch. Host command completion does not prove container/build settlement. Confirm termination of the exact owned host process and daemon-side work before retrying; if either remains uncertain, HOLD. Preserve sanitized reports, then remove only newly created, verified test-owned artifacts whose cleanup is authorized. Do not prune shared resources, reset Docker, stop unrelated containers, or remove pre-existing images/volumes. Never publish images or source as part of a test.
