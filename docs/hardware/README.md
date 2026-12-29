@@ -15,6 +15,8 @@ Programming advice depends on physical or emulated hardware, not just language. 
 
 This directory is a planned knowledge map, not a claim that any listed platform has been tested. Start with common [assembly patterns](../languages/assembly/README.md), then use the exact hardware manual. Use only lawful documented homebrew tooling; never redistribute proprietary SDKs, ROMs, firmware or game assets, bypass protections, or claim emulator results establish hardware parity.
 
+For documented emulator and toolchain choices, see the [retro hardware emulator catalog](emulator-catalog.md). This initial reference is not exhaustive; PlayStation profiles remain planned separately. No emulator execution is claimed.
+
 References for early retrieval: [Commodore computer line and documentation](https://commodore.net/computer/), [TI-83 Plus developer guide](https://education.ti.com/html/eguides/discontinued/computer-software/EN/SDK-TI-83-Developer-Guide_EN.pdf), [CE programming hardware overview](https://ce-programming.github.io/toolchain/v13.0/static/hardware.html). Additional architecture-specific primary references and reviewed tutorials will be added incrementally.
 
 Use the [CPU architecture index](../architectures/README.md) first for processor semantics. The [Z80 track](../architectures/z80/README.md) and [TI calculator family profiles](ti-calculators/README.md) distinguish CPU instructions from each machine's actual memory and device interface.
