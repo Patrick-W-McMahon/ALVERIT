@@ -27,6 +27,7 @@ The purpose is to help an agent retrieve the right knowledge at the right moment
 - **Java environment:** use [Java environment verification](skills/alverit-java-environment-verification/SKILL.md) for the exact JDK, runtime and target release (initial guidance; source and simulated workflow review only).
 - **Gradle/Maven projects:** use [Gradle/Maven project verification](skills/alverit-gradle-maven-project-verification/SKILL.md) for pinned wrappers, cached inputs, actual tasks and test evidence (initial guidance; source and simulated workflow review only).
 - **Android development:** use [Android app setup and verification](skills/alverit-android-app-verification/SKILL.md) for the existing Android SDK, Gradle, and approved emulator or device (initial guidance; source and synthetic-workflow review only, not device-tested).
+- **Virtual machine testing:** use [Virtual machine test verification](skills/alverit-virtual-machine-test-verification/SKILL.md) for an approved local guest and isolated cross-platform verification (initial guidance; source review only, no live VM testing).
 - **Verification:** read the [feedback loop](docs/workflow/feedback-loop.md) and [ProofRunKit guide](tools/proofrunkit.md).
 - **Contributors:** read [CONTRIBUTING.md](CONTRIBUTING.md) and the [evidence and tutorial standard](docs/workflow/contribution-standard.md).
 

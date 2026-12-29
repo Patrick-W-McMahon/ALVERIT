@@ -20,6 +20,7 @@ ALVERIT is a living, agent-first programming reference and tooling guide. Prefer
 - [Java environment verification skill](skills/alverit-java-environment-verification/SKILL.md): initial guidance; source and simulated workflow review only.
 - [Gradle/Maven project verification skill](skills/alverit-gradle-maven-project-verification/SKILL.md): initial guidance; source and simulated workflow review only.
 - [Android app setup and verification skill](skills/alverit-android-app-verification/SKILL.md): initial guidance; source/synthetic-workflow review, not device-tested.
+- [Virtual machine test verification skill](skills/alverit-virtual-machine-test-verification/SKILL.md): initial guidance; source review only, no live VM testing.
 - [Contribution and tutorial standard](docs/workflow/contribution-standard.md)
 
 - [C17 checked allocation-size arithmetic tutorial](tutorials/c/checked-size-arithmetic.md)

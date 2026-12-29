@@ -102,6 +102,12 @@
       "languages": ["java"]
     },
     {
+      "id": "alverit-virtual-machine-test-verification",
+      "path": "skills/alverit-virtual-machine-test-verification/SKILL.md",
+      "status": "initial-guidance",
+      "languages": ["c", "cpp", "csharp", "java", "javascript", "lua", "assembly"]
+    },
+    {
       "id": "alverit-android-app-verification",
       "path": "skills/alverit-android-app-verification/SKILL.md",
       "status": "initial-guidance",
