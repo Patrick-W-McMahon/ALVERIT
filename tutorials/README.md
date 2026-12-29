@@ -10,6 +10,8 @@ This directory is intended for concise task-oriented tutorials, not a gallery of
 - [Check allocation-size arithmetic before committing an output](c/checked-size-arithmetic.md) — C17 checked multiplication/addition and transactional output, with 32 verified boundary checks.
 - [Verify scope-bound resource lifetime with RAII](cpp/verify-scope-bound-resource-lifetime.md) — C++17 move-only resource ownership, six verified positive cases and a calibrated exception-path regression.
 
+- [Validate provider identity before committing state](architecture/validate-provider-identity.md) — distinct provider intent, transactional admission and once-only activation; illustrative verification cases only.
+
 Planned initial sequences:
 
 - C: safe bounded buffer ownership and allocation; overflow-aware arithmetic; errors and cleanup; actual CLI/library verification.

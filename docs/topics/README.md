@@ -30,3 +30,5 @@ Prefer a proven stable formulation, explicit bounds and verification before tuni
 ## State ownership and transactions
 
 - [Revision-bound detached UI drafts](../../tutorials/architecture/revision-bound-detached-ui-drafts.md): one canonical owner, coherent revision snapshots, validated preparation and serialized commit; persistence remains a separate contract.
+
+- [Validate provider identity before committing state](../../tutorials/architecture/validate-provider-identity.md): stable identifiers, explicit None, provider admission, and separate activation; proposed verification procedure.
