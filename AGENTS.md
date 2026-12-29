@@ -11,7 +11,8 @@
 5. For C and C++ review, use the task-specific [evidence-first review skill](skills/alverit-c-cpp-evidence-first-review/SKILL.md). For Windows-host WSL setup or development/testing, use [WSL development and testing](skills/alverit-wsl-development-test/SKILL.md); do not apply it on native Linux or macOS. For Android app setup or testing, select [Android app setup and verification](skills/alverit-android-app-verification/SKILL.md); load only relevant stages and use the approved test target.
 6. For compiler, target architecture, SDK or link/run evidence, select [C/C++ toolchain verification](skills/alverit-c-cpp-toolchain-verification/SKILL.md); never silently substitute a target or toolchain.
 7. For local container setup and testing, select [Docker setup and container verification](skills/alverit-docker-container-verification/SKILL.md); verify the exact approved daemon/context before probing or running containers.
-8. Consult authoritative specifications or project documentation for uncertainty. Treat this repository's provisional material as a hypothesis, not as a substitute for a language standard.
+8. For CMake project configuration, build and CTest, select [CMake project verification](skills/alverit-cmake-project-verification/SKILL.md); preserve exact generator, target and configuration in an admitted isolated build tree.
+9. Consult authoritative specifications or project documentation for uncertainty. Treat this repository's provisional material as a hypothesis, not as a substitute for a language standard.
 
 ## Work rules
 

@@ -15,6 +15,7 @@ ALVERIT is a living, agent-first programming reference and tooling guide. Prefer
 - [C and C++ evidence-first review skill](skills/alverit-c-cpp-evidence-first-review/SKILL.md)
 - [WSL development and testing skill](skills/alverit-wsl-development-test/SKILL.md): Windows host only; initial guidance, limited synthetic-workflow validation.
 - [C/C++ toolchain verification skill](skills/alverit-c-cpp-toolchain-verification/SKILL.md): initial guidance; limited GCC/Linux WSL validation.
+- [CMake project verification skill](skills/alverit-cmake-project-verification/SKILL.md): initial guidance; source and simulated workflow review only.
 - [Docker setup and container verification skill](skills/alverit-docker-container-verification/SKILL.md): initial guidance; source review only, no live daemon/container testing.
 - [Android app setup and verification skill](skills/alverit-android-app-verification/SKILL.md): initial guidance; source/synthetic-workflow review, not device-tested.
 - [Contribution and tutorial standard](docs/workflow/contribution-standard.md)
