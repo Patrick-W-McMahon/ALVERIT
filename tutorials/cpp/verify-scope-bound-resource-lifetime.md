@@ -82,4 +82,6 @@ Where supported, repeat using `-DNDEBUG -fsanitize=undefined -fno-sanitize-recov
 
 ## Limitations
 
+For a separate verified cooperative-thread fixture with deterministic stop and join, see [joined-worker ownership](joined-worker-ownership.md).
+
 The fixture checks deterministic ownership semantics, not actual OS close failures, stale raw pointer access, asynchronous cancellation, thread safety, abnormal process termination, heap leak detection or resource exhaustion outside this two-slot model. A sanitizer pass is complementary evidence, not a substitute for the explicit ownership oracle. Apply the same approach to the actual resource API and entry point in your project, with real failure injection and observations where appropriate.

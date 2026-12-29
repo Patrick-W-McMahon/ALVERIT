@@ -25,6 +25,7 @@ ALVERIT is a living, agent-first programming reference and tooling guide. Prefer
 
 - [C17 checked allocation-size arithmetic tutorial](tutorials/c/checked-size-arithmetic.md)
 - [C++17 resource lifetime and RAII verification tutorial](tutorials/cpp/verify-scope-bound-resource-lifetime.md)
+- [C++17 joined-worker ownership tutorial](tutorials/cpp/joined-worker-ownership.md): scoped synthetic WSL ordinary and sanitizer verification.
 - [C++17 idle callback snapshot allocation tutorial](tutorials/cpp/allocation-free-idle-dispatch.md)
 - [Windows Job Object accounting tutorial](tutorials/workflow/windows-job-accounting.md): scoped synthetic controls verified; no nested build or product claim.
 

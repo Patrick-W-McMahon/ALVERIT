@@ -48,6 +48,8 @@ A process-wide exit is not an adequate cleanup strategy for a reusable module, e
 
 Illustrative dependency order: acquire buffer, then state containing a borrow of that buffer, then a worker that borrows state. At shutdown the worker is stopped and joined, state is destroyed, and finally the buffer is freed. If the worker does not settle, state and buffer must remain live. In C use explicit ownership records and one cleanup path; in C++ use correctly ordered RAII members plus a checked shutdown boundary. A destructor is not a hard deadline or proof that an arbitrary worker can stop.
 
+For a standalone C++17 cooperative worker fixture with explicit join and construction-failure checks, see [joined-worker ownership](../cpp/joined-worker-ownership.md).
+
 The OS normally reclaims the terminated process's address space. That does not replace orderly release of external resources, output flushing, callback settlement or in-process ownership cleanup. Free/delete return allocations to the relevant allocator; the allocator may keep memory for later requests, so RSS need not immediately fall. Distinguish a growing set of live owned allocations from intentional, bounded allocator caches, pools or reusable capacity. A flat RSS curve alone does not prove no leaks; increased RSS alone does not prove a leak.
 
 ## Verify failure and teardown deliberately

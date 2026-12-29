@@ -9,6 +9,7 @@ This directory is intended for concise task-oriented tutorials, not a gallery of
 - [Skip idle callback snapshots without changing dispatch semantics](cpp/allocation-free-idle-dispatch.md) — C++17 scoped allocation counters with calibrated reference and verified active/exception controls.
 - [Check allocation-size arithmetic before committing an output](c/checked-size-arithmetic.md) — C17 checked multiplication/addition and transactional output, with 32 verified boundary checks.
 - [Verify scope-bound resource lifetime with RAII](cpp/verify-scope-bound-resource-lifetime.md) — C++17 move-only resource ownership, six verified positive cases and a calibrated exception-path regression.
+- [Join an owned worker before releasing its borrowed state](cpp/joined-worker-ownership.md) — C++17 deterministic join and partial construction; ten case executions across ordinary and ASan/UBSan WSL configurations.
 
 - [Validate provider identity before committing state](architecture/validate-provider-identity.md) — distinct provider intent, transactional admission and once-only activation; illustrative verification cases only.
 
