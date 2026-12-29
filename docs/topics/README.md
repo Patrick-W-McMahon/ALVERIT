@@ -36,3 +36,7 @@ Prefer a proven stable formulation, explicit bounds and verification before tuni
 - [Validate provider identity before committing state](../../tutorials/architecture/validate-provider-identity.md): stable identifiers, explicit None, provider admission, and separate activation; proposed verification procedure.
 
 - [Compose object hierarchies with typed, instance-local references](../../tutorials/architecture/compose-typed-object-hierarchies.md): distinct identity domains, typed reference remapping, and atomic instance admission; proposed verification procedure.
+
+## Build and test environments
+
+- [Diagnose security-product interruptions during builds and tests](../../tutorials/workflow/diagnose-security-product-build-interruptions.md): bounded startup, evidence-based diagnosis, safe process settlement, and no bypass of protections; illustrative cases only.
