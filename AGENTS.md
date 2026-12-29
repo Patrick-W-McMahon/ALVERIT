@@ -13,7 +13,8 @@
 7. For local container setup and testing, select [Docker setup and container verification](skills/alverit-docker-container-verification/SKILL.md); verify the exact approved daemon/context before probing or running containers.
 8. For CMake project configuration, build and CTest, select [CMake project verification](skills/alverit-cmake-project-verification/SKILL.md); preserve exact generator, target and configuration in an admitted isolated build tree.
 9. For Java JDK and runtime prerequisites, select [Java environment verification](skills/alverit-java-environment-verification/SKILL.md); preserve the required compiler, build JVM and target release.
-10. Consult authoritative specifications or project documentation for uncertainty. Treat this repository's provisional material as a hypothesis, not as a substitute for a language standard.
+10. For an existing Gradle or Maven build/test workflow, select [Gradle/Maven project verification](skills/alverit-gradle-maven-project-verification/SKILL.md); admit the pinned wrapper, exact dependency scope and requested tests.
+11. Consult authoritative specifications or project documentation for uncertainty. Treat this repository's provisional material as a hypothesis, not as a substitute for a language standard.
 
 ## Work rules
 

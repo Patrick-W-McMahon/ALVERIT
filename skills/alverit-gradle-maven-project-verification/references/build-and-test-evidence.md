@@ -1,0 +1,54 @@
+# Gradle/Maven build and test evidence
+
+Use the relevant tool's section, not both. These examples describe planning and evidence only; they are not commands to run or authority to execute a project.
+
+## Common admission
+
+Identify exact source and working changes, modules, task/lifecycle requirements, pinned tool version, actual host and target, build JVM versus compiler/test JDK, expected reports and bounded execution. Inspect trusted existing wrapper metadata and scripts, any wrapper JAR or downloaded distribution's provenance and approved integrity information. Verify official distribution identity and compare pinned checksums against trusted provenance; a checksum supplied solely by unexpected code is not independent trust. Do not execute wrappers to discover their version before admission.
+
+Inspect only relevant effective build configuration. Gradle settings, build scripts, initialization scripts, plugins and included builds can execute; Maven parent POMs, profiles, extensions, plugins and lifecycle bindings can change behavior. Review test support scripts and generated/embedded executable inputs as appropriate. Do not expose repository authentication, tokens, passwords, personal settings files or broad environment dumps. If private configuration is required, inspect sanitized scope and let the owner handle visible authentication privately; do not copy credentials into command arguments, logs or artifacts. Never disable TLS, checksum or dependency verification to unblock a build.
+
+Offline settings do not impose a general network boundary. Wrapper startup/distribution acquisition occurs before the underlying tool interprets its offline option; provisioning, custom tasks/plugins and tests can have their own network behavior. Cached-only means the exact admitted distribution, verified plugins/dependencies, toolchains and project inputs are locally available in the intended environment. If no network is required, use an approved bounded isolation mechanism that actually enforces that scope, or HOLD. Do not infer no charges, transfers or connectivity from an offline flag or a cache hit. Report missing inputs before launch rather than broadening permissions. Cache writes or generated outputs must stay within the approved workspace/resource budget; never prune shared caches or copy them to external systems.
+
+## Gradle: task graph and reporting
+
+- Preserve the project's declared wrapper version and official distribution identity. Inspect gradlew/gradlew.bat, gradle-wrapper.properties, wrapper JAR and trusted checksum/integrity policy, settings/build logic, version catalogs, lockfiles, repository and plugin declarations, approved init scripts, included builds and project/task toolchain settings. Verify the distribution and dependency cache availability before any wrapper invocation. Do not regenerate the wrapper or update dependencies automatically.
+- The client and Daemon can use different JVMs, and Java toolchains can choose compile/test JVMs independently. Read the exact version compatibility matrix, daemon/toolchain criteria and provisioning behavior. If the requested JDK is unavailable or auto-provisioning is not authorized, HOLD rather than change it. An admitted existing build JVM does not prove the application runtime.
+- Gradle offline mode uses cached dependency resolution; it does not guarantee arbitrary build code stays offline. Inspect plugin/dependency verification and retain established locks/trust policy. A task-list or dry-run request is not a safe source-only probe: configuration executes project code.
+- Select exact module/task paths and authorized test filters, accounting for dependencies, finalizers, fixtures and custom test tasks. Task names such as test, check and build have project-defined behavior and may select different work. Build scans may upload data; do not enable them or use publication/deploy tasks without explicit scope.
+- Distinguish task executed from UP-TO-DATE, FROM-CACHE, SKIPPED, NO-SOURCE and other actual task outcomes. A successful build or restored XML report is not fresh test execution. Use an admitted isolation/re-execution approach if fresh behavior is required; review effective task options first and account for reruns and their side effects. Do not blindly clear caches, clean shared outputs or repeat tasks.
+- Check actual test reports (often per-task XML and HTML under build output, but configurable), exact test engine, case identities including parameters, failures/errors/skips, and relevant assertions. Preserve worker output and fresh report identity. Do not let test filters, ignoreFailures, disabled tests, or missing engines hide required cases; report exceptions honestly.
+
+The Gradle daemon may outlive its client, and even a no-daemon invocation can use a single-use daemon when JVM requirements differ. A bounded launcher timeout cannot establish daemon/task/worker settlement. Plan owned invocation and its actual execution boundary in advance; never issue a broad daemon-stop command or kill all Java processes to clean a specific run. A deliberately reused daemon needs attributable completion of this run, no surviving test-owned work, and an approved reuse policy; if unclear, HOLD.
+
+Primary sources: [Gradle wrapper](https://docs.gradle.org/current/userguide/gradle_wrapper.html), [Java compatibility](https://docs.gradle.org/current/userguide/compatibility.html), [toolchains](https://docs.gradle.org/current/userguide/toolchains.html), [dependency caching/offline](https://docs.gradle.org/current/userguide/dependency_caching.html), [dependency verification](https://docs.gradle.org/current/userguide/dependency_verification.html), [daemon](https://docs.gradle.org/current/userguide/gradle_daemon.html) and [JVM testing](https://docs.gradle.org/current/userguide/java_testing.html).
+
+## Maven: lifecycle and reporting
+
+- Preserve exact mvnw/mvnw.cmd and .mvn wrapper distribution metadata and integrity checks, including wrapper script/JAR if present. Maven wrappers have different distributions/types; do not assume a local binary means an absent wrapper distribution is safe to fetch. A version probe through an unreviewed wrapper is still code execution and can download.
+- Read project POMs, parent POMs, reactor modules, profiles, plugin versions/bindings, extensions and .mvn configuration, relevant toolchain choices and repository settings in sanitized scope. Verify the exact Maven version's Java runtime requirements and separately the JDK chosen by toolchain-aware plugins. Maven offline mode avoids remote resolution by Maven's dependency mechanism, not arbitrary plugin/test network actions. Missing cached dependency/plugin/parent is a blocker. Do not turn off checksum enforcement or overwrite user repository configuration.
+- Choose only the required reactor modules and reviewed lifecycle/goal. Maven's default lifecycle phases accumulate: test runs configured unit-test phase, package builds its package, verify includes prior phases and configured integration verification, while install writes to the local Maven repository and deploy publishes to a remote repository. Clean is separate and can remove pre-existing outputs. None of these labels guarantees the project's plugins are side-effect-free.
+- For Maven Failsafe integration tests, use the reviewed lifecycle through verify when appropriate, rather than stopping at integration-test and omitting post-integration cleanup and result verification. Confirm any services, fixtures or external dependencies are separately authorized, owned and settled. Do not run a service or publish a package to satisfy a unit-test prerequisite.
+- Inspect actual Surefire/Failsafe reports, commonly under target/surefire-reports and target/failsafe-reports (configurable), reactor/module statuses, exact test identities and fresh report origin. A unit-test phase does not prove integration coverage. A successful reactor summary can coexist with skipped/missing tests or ignored failures. Review effective skip flags, fail-on-no-tests behavior, filters, test engine and failure policy. Do not relax the policy to obtain green output.
+
+Maven may spawn JVMs, test workers and integration services. Timeouts for a test or fork do not ensure the whole application settles, especially if an external service is launched. Confirm exact owned-process identity and approved cleanup at the boundary; never infer global safety from Maven launcher exit or terminate unrelated workers.
+
+Primary sources: [Maven wrapper](https://maven.apache.org/tools/wrapper/), [release requirements](https://maven.apache.org/docs/history.html), [toolchains](https://maven.apache.org/guides/mini/guide-using-toolchains.html), [CLI reference](https://maven.apache.org/ref/current/maven-embedder/cli.html), [lifecycle](https://maven.apache.org/guides/introduction/introduction-to-the-lifecycle.html), [Surefire](https://maven.apache.org/surefire/maven-surefire-plugin/) and [Failsafe](https://maven.apache.org/surefire/maven-failsafe-plugin/). Use the documentation version matching the pinned tool/plugin.
+
+## Scope and evidence
+
+Private receipt: source and wrapper identity, build tool/version and requested/observed JVM/toolchain, module/profile/variant/task or goal, admitted cache/distribution/dependency identity, effective options and isolation, startup/run/resource limits, owner/process identities and result/settlement, actual exit status and execution/cached/skipped stage outcomes, exact expected versus observed tests and fresh report hashes, cleanup scope. Keep sensitive settings/paths/tokens out of any public summary. No report counts alone substitute for exact case coverage.
+
+| Conceptual case (not executed) | Required decision |
+|---|---|
+| Previous Gradle timeout with daemon/worker state unknown | HOLD before wrapper, task listing or staging. |
+| Offline requested, wrapper distribution missing | HOLD before invocation; offline does not stop wrapper acquisition. |
+| Distribution cached, required plugin/dependency/JDK missing | Stop; identify missing input, no unauthorized fallback/download. |
+| Project's compiler JDK differs from required build JVM | Verify both independently; preserve exact toolchain requirement. |
+| Test task FROM-CACHE and report exists | Cache evidence only; not a fresh execution result. |
+| Maven test passed, integration verification required | Unit-test scope only; review and separately authorize required lifecycle/fixtures. |
+| Requested case absent, unauthorized skipped or ignored failure | Not a pass; preserve actual outcomes. |
+| Repository authentication needed | Visible private owner handoff; no secret collection or logging. |
+| Launcher exited but integration service still active | HOLD; establish owned settlement before retry or cleanup. |
+
+No Gradle/Maven wrapper, JVM, task, lifecycle, service, dependency retrieval or test was run for this reference.

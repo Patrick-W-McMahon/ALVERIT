@@ -96,6 +96,12 @@
       "languages": ["java"]
     },
     {
+      "id": "alverit-gradle-maven-project-verification",
+      "path": "skills/alverit-gradle-maven-project-verification/SKILL.md",
+      "status": "initial-guidance",
+      "languages": ["java"]
+    },
+    {
       "id": "alverit-android-app-verification",
       "path": "skills/alverit-android-app-verification/SKILL.md",
       "status": "initial-guidance",
