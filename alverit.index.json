@@ -64,6 +64,12 @@
       "path": "skills/alverit-c-cpp-evidence-first-review/SKILL.md",
       "status": "initial-guidance",
       "languages": ["c", "cpp"]
+    },
+    {
+      "id": "alverit-wsl-development-test",
+      "path": "skills/alverit-wsl-development-test/SKILL.md",
+      "status": "initial-guidance",
+      "languages": ["c", "cpp"]
     }
   ],
   "contribution": "docs/workflow/contribution-standard.md",

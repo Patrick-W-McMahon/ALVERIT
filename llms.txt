@@ -13,6 +13,7 @@ ALVERIT is a living, agent-first programming reference and tooling guide. Prefer
 - [Tool references](tools/README.md)
 - [ProofRunKit](tools/proofrunkit.md)
 - [C and C++ evidence-first review skill](skills/alverit-c-cpp-evidence-first-review/SKILL.md)
+- [WSL development and testing skill](skills/alverit-wsl-development-test/SKILL.md): Windows host only; initial guidance, limited synthetic-workflow validation.
 - [Contribution and tutorial standard](docs/workflow/contribution-standard.md)
 
 - [C17 checked allocation-size arithmetic tutorial](tutorials/c/checked-size-arithmetic.md)
