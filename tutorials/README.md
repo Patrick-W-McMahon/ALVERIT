@@ -19,6 +19,7 @@ This directory is intended for concise task-oriented tutorials, not a gallery of
 - [Diagnose security-product interruptions during builds and tests](workflow/diagnose-security-product-build-interruptions.md) — separate startup and test timing, correlate security events, preserve safeguards; illustrative cases only.
 
 - [Own allocations and resources through failure and shutdown](memory/ownership-failure-shutdown.md) — paired ownership, partial failure, orderly worker teardown and leak evidence; illustrative cases only.
+- [Interpret Windows Job Object accounting correctly](workflow/windows-job-accounting.md) — scoped Windows synthetic normal/failure/timeout controls verified; no nested build or product claim.
 
 Planned initial sequences:
 
