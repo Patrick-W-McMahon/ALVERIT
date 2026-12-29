@@ -90,6 +90,12 @@
       "languages": ["c", "cpp"]
     },
     {
+      "id": "alverit-java-environment-verification",
+      "path": "skills/alverit-java-environment-verification/SKILL.md",
+      "status": "initial-guidance",
+      "languages": ["java"]
+    },
+    {
       "id": "alverit-android-app-verification",
       "path": "skills/alverit-android-app-verification/SKILL.md",
       "status": "initial-guidance",

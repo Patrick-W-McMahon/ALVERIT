@@ -24,6 +24,7 @@ The purpose is to help an agent retrieve the right knowledge at the right moment
 - **C/C++ toolchain:** use [C/C++ toolchain verification](skills/alverit-c-cpp-toolchain-verification/SKILL.md) for exact compiler, target, SDK and compile-link-run evidence (initial guidance; limited GCC/Linux WSL validation).
 - **CMake projects:** use [CMake project verification](skills/alverit-cmake-project-verification/SKILL.md) for exact generator, presets, isolated build configuration and CTest evidence (initial guidance; source and simulated workflow review only).
 - **Container development:** use [Docker setup and container verification](skills/alverit-docker-container-verification/SKILL.md) for an approved local Docker target (initial guidance; source review only, no live daemon or container testing).
+- **Java environment:** use [Java environment verification](skills/alverit-java-environment-verification/SKILL.md) for the exact JDK, runtime and target release (initial guidance; source and simulated workflow review only).
 - **Android development:** use [Android app setup and verification](skills/alverit-android-app-verification/SKILL.md) for the existing Android SDK, Gradle, and approved emulator or device (initial guidance; source and synthetic-workflow review only, not device-tested).
 - **Verification:** read the [feedback loop](docs/workflow/feedback-loop.md) and [ProofRunKit guide](tools/proofrunkit.md).
 - **Contributors:** read [CONTRIBUTING.md](CONTRIBUTING.md) and the [evidence and tutorial standard](docs/workflow/contribution-standard.md).

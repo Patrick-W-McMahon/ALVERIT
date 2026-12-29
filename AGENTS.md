@@ -12,7 +12,8 @@
 6. For compiler, target architecture, SDK or link/run evidence, select [C/C++ toolchain verification](skills/alverit-c-cpp-toolchain-verification/SKILL.md); never silently substitute a target or toolchain.
 7. For local container setup and testing, select [Docker setup and container verification](skills/alverit-docker-container-verification/SKILL.md); verify the exact approved daemon/context before probing or running containers.
 8. For CMake project configuration, build and CTest, select [CMake project verification](skills/alverit-cmake-project-verification/SKILL.md); preserve exact generator, target and configuration in an admitted isolated build tree.
-9. Consult authoritative specifications or project documentation for uncertainty. Treat this repository's provisional material as a hypothesis, not as a substitute for a language standard.
+9. For Java JDK and runtime prerequisites, select [Java environment verification](skills/alverit-java-environment-verification/SKILL.md); preserve the required compiler, build JVM and target release.
+10. Consult authoritative specifications or project documentation for uncertainty. Treat this repository's provisional material as a hypothesis, not as a substitute for a language standard.
 
 ## Work rules
 
