@@ -11,6 +11,10 @@
 - Distinguish memory addressing from the Z80's I/O instructions and port decoding. The CPU instruction describes a bus transaction, not the device or its register layout. Never invent port addresses or assume their upper address bits are ignored by the actual hardware.
 - Account for instruction T-states, conditional paths, interrupt effects, wait states and device timing. A CPU instruction table is not sufficient evidence for whole-machine cycle accuracy.
 
+## Programming reference
+
+- [Classic Z80 programming fundamentals](programming-fundamentals.md): register/flag and addressing contracts, bounded byte-sum subroutine, hand-checked timing and verification cases.
+
 ## Planned task tutorials
 
 1. Multi-byte addition/subtraction with explicit carry and borrow contracts.
