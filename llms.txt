@@ -29,5 +29,7 @@ ALVERIT is a living, agent-first programming reference and tooling guide. Prefer
 - [C++17 idle callback snapshot allocation tutorial](tutorials/cpp/allocation-free-idle-dispatch.md)
 - [Windows Job Object accounting tutorial](tutorials/workflow/windows-job-accounting.md): scoped synthetic controls verified; no nested build or product claim.
 
+- [Verify typed toolchain-cache metadata](tutorials/workflow/verify-toolchain-cache-metadata.md): scoped C++17 synthetic GCC/Linux Debug and Release verification; no actual CMake/Windows claim.
+
 - [CPU architectures](docs/architectures/README.md)
 - [Z80 reference track](docs/architectures/z80/README.md)

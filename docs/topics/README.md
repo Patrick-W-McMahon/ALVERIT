@@ -42,3 +42,5 @@ Prefer a proven stable formulation, explicit bounds and verification before tuni
 ## Build and test environments
 
 - [Diagnose security-product interruptions during builds and tests](../../tutorials/workflow/diagnose-security-product-build-interruptions.md): bounded startup, evidence-based diagnosis, safe process settlement, and no bypass of protections; illustrative cases only.
+
+- [Verify typed toolchain-cache metadata](../../tutorials/workflow/verify-toolchain-cache-metadata.md): exact key/type/value evidence, bounded input and restricted lexical path comparison; synthetic C++17 GCC/Linux checks only.

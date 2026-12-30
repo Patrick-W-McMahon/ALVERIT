@@ -22,6 +22,8 @@ This directory is intended for concise task-oriented tutorials, not a gallery of
 - [Own allocations and resources through failure and shutdown](memory/ownership-failure-shutdown.md) — paired ownership, partial failure, orderly worker teardown and leak evidence; illustrative cases only.
 - [Interpret Windows Job Object accounting correctly](workflow/windows-job-accounting.md) — scoped Windows synthetic normal/failure/timeout controls verified; no nested build or product claim.
 
+- [Verify typed toolchain-cache metadata](workflow/verify-toolchain-cache-metadata.md) — C++17 exact synthetic key, type and value checks; 33 verified GCC/Linux Debug and 33 Release outcomes.
+
 Planned initial sequences:
 
 - C: safe bounded buffer ownership and allocation; overflow-aware arithmetic; errors and cleanup; actual CLI/library verification.
