@@ -11,6 +11,7 @@ This directory is intended for concise task-oriented tutorials, not a gallery of
 - [Check allocation-size arithmetic before committing an output](c/checked-size-arithmetic.md) — C17 checked multiplication/addition and transactional output, with 32 verified boundary checks.
 - [Validate a bounded disjoint record layout](cpp/validate-disjoint-record-layout.md) — C++17 checked ranges, exact coverage and transactional output; 28 Linux Debug/Release checks each and three deliberate defect controls.
 - [Keep editor drag, zoom and list selection arithmetic bounded](cpp/editor-navigation-controls.md) - C++17 numeric helpers, 876,115 independently replicated reference checks each Debug/Release.
+- [Choose a deterministic minimum from a bounded list](cpp/deterministic-candidate-tie.md) - C++17 validated tie selection, 1,310,720 independently replicated reference evaluations per mode.
 - [Verify small bounded editor data contracts](cpp/bounded-editor-contracts.md) - C++17 grid indexing, RGBA offset and immutable record transitions; independently verified synthetic reference checks.
 - [Bound small UI ranges, clipping and machine labels](cpp/bounded-ui-admission.md) - C++17 allocation-free helpers, 30,460 synthetic boundary/reference scenarios each Debug and Release plus original regressions.
 - [Sort 2D sprites using finite foot-depth keys](cpp/finite-foot-depth-order.md) - C++17 bounded deterministic ordering; 37 verified Linux Debug/Release checks each and three deliberate defect controls.
