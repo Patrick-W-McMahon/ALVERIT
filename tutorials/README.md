@@ -9,6 +9,7 @@ This directory is intended for concise task-oriented tutorials, not a gallery of
 - [Skip idle callback snapshots without changing dispatch semantics](cpp/allocation-free-idle-dispatch.md) — C++17 scoped allocation counters with calibrated reference and verified active/exception controls.
 - [Check allocation-size arithmetic before committing an output](c/checked-size-arithmetic.md) — C17 checked multiplication/addition and transactional output, with 32 verified boundary checks.
 - [Validate a bounded disjoint record layout](cpp/validate-disjoint-record-layout.md) — C++17 checked ranges, exact coverage and transactional output; 28 Linux Debug/Release checks each and three deliberate defect controls.
+- [Verify small bounded editor data contracts](cpp/bounded-editor-contracts.md) - C++17 grid indexing, RGBA offset and immutable record transitions; independently verified synthetic reference checks.
 - [Bound small UI ranges, clipping and machine labels](cpp/bounded-ui-admission.md) - C++17 allocation-free helpers, 30,460 synthetic boundary/reference scenarios each Debug and Release plus original regressions.
 - [Sort 2D sprites using finite foot-depth keys](cpp/finite-foot-depth-order.md) - C++17 bounded deterministic ordering; 37 verified Linux Debug/Release checks each and three deliberate defect controls.
 - [Select an exact pixel palette](cpp/exact-palette-selection.md) — C++17 immutable source, exact keys, alpha preservation and transactional output; 20 verified Linux Debug/Release checks each and three defect controls.
