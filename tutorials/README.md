@@ -4,6 +4,7 @@ This directory is intended for concise task-oriented tutorials, not a gallery of
 
 ## Available tutorials
 
+- [Preserve small differences between large rounded products](numerics/compensated-product-difference.md) - C++17 compensated FMA example, 8,217 independently verified checks each Debug/Release.
 - [Stable softmax and gradient verification](numerics/stable-softmax.md) — numerical reasoning and a two-class C++17 cross-entropy companion (140 Linux checks each Debug and Release); no performance claim.
 - [Revision-bound detached UI drafts](architecture/revision-bound-detached-ui-drafts.md) — one owner, coherent snapshots and transactional commit; C++17 session/revision example: 29 Linux Debug/Release checks each, three defect controls.
 - [Skip idle callback snapshots without changing dispatch semantics](cpp/allocation-free-idle-dispatch.md) — C++17 scoped allocation counters with calibrated reference and verified active/exception controls.
