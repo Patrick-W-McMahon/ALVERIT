@@ -25,6 +25,7 @@ Prefer a proven stable formulation, explicit bounds and verification before tuni
 
 - [Check allocation-size arithmetic before committing an output](../../tutorials/c/checked-size-arithmetic.md): checked count and byte extent arithmetic with unchanged failure output.
 - [Validate a bounded disjoint record layout](../../tutorials/cpp/validate-disjoint-record-layout.md): checked products and containment, overlap, optional coverage, and unchanged failure output; scoped synthetic native verification.
+- [Select an exact pixel palette](../../tutorials/cpp/exact-palette-selection.md): exact key matching, untouched transparent pixels, independent variants and duplicate-map rejection; scoped synthetic native checks.
 
 - [Skip idle callback snapshots without changing dispatch semantics](../../tutorials/cpp/allocation-free-idle-dispatch.md): prove the baseline actually allocates, measure scoped deltas, preserve active and exceptional behavior.
 

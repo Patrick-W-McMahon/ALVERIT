@@ -25,6 +25,7 @@ ALVERIT is a living, agent-first programming reference and tooling guide. Prefer
 
 - [C17 checked allocation-size arithmetic tutorial](tutorials/c/checked-size-arithmetic.md)
 - [Validate a bounded disjoint record layout](tutorials/cpp/validate-disjoint-record-layout.md): synthetic C++17 28 Debug/Release checks each, three calibrated negative controls; no production parser or authorization claim.
+- [Select an exact pixel palette](tutorials/cpp/exact-palette-selection.md): synthetic C++17 20 Debug/Release checks each, three defect controls; no native renderer claim.
 - [C++17 resource lifetime and RAII verification tutorial](tutorials/cpp/verify-scope-bound-resource-lifetime.md)
 - [C++17 joined-worker ownership tutorial](tutorials/cpp/joined-worker-ownership.md): scoped synthetic WSL ordinary and sanitizer verification.
 - [C++17 idle callback snapshot allocation tutorial](tutorials/cpp/allocation-free-idle-dispatch.md)
