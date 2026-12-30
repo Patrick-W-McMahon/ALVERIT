@@ -74,3 +74,16 @@ An accepted in-memory edit is not proof of persistence. Mark it unsaved until th
 **Evidence rule:** this original tutorial is inspired by a detached typed preparation technique with scoped native test evidence for context rejection, validation, no-op and candidate independence. The pseudocode and proposed owner, GUI, concurrency and persistence tests are illustrative verification procedures, not recorded runs of an ALVERIT implementation or proof of a complete editor or save pipeline.
 
 Use [ProofRunKit](../../tools/proofrunkit.md) to orchestrate actual reproducible verification commands and the [feedback loop](../../docs/workflow/feedback-loop.md) to improve the evidence-backed implementation.
+
+## Runnable C++17 example: session identity and revision
+
+The [small standalone example](revision-bound-draft.cpp) uses a private shared session token owned by a single noncopyable, nonmovable store, with each detached draft retaining only a weak reference. Closing and reopening the store creates a new token even if the storage address and initial revision are reused. A draft does not prolong the owner's lifetime. Its address is never used as its authority. The same stamp, validation, no-op and checked-revision decisions precede a scalar commit that cannot throw. An invalid restored value is explicitly rejected rather than normalized silently. This integer-only example is serialized by its caller and has no concurrent use, authentication, storage, UI or synchronization guarantee. Its single shared token per store is not a recommendation to add shared ownership to every object.
+
+```sh
+c++ -std=c++17 -Wall -Wextra -Wpedantic -Werror -O0 -g revision-bound-draft.cpp -o draft-debug
+./draft-debug
+c++ -std=c++17 -Wall -Wextra -Wpedantic -Werror -O3 -DNDEBUG revision-bound-draft.cpp -o draft-release
+./draft-release
+```
+
+Direct Linux x86-64 GCC 14.2 Debug and Release runs each exited zero with `TOTAL 29/29`. Three separately compiled deliberate defect controls (omitting session, stale revision, or exhaustion checks) each exited 1 and failed their intended cases. The executable covers actual same-storage reopening, wrong live owner, stale no-op, dirty state preservation, input bounds, cancellation and last admissible revision. This does not validate an editor, file persistence, thread safety, sanitizers or Windows.
