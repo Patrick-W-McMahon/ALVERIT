@@ -54,3 +54,22 @@ This is scoped synthetic verification on Windows, not proof of a nested supervis
 - [Job process-ID list structure](https://learn.microsoft.com/en-us/windows/win32/api/winnt/ns-winnt-jobobject_basic_process_id_list)
 - [GetExitCodeProcess](https://learn.microsoft.com/en-us/windows/win32/api/processthreadsapi/nf-processthreadsapi-getexitcodeprocess)
 - [TerminateJobObject](https://learn.microsoft.com/en-us/windows/win32/api/jobapi2/nf-jobapi2-terminatejobobject)
+
+## Verify a decision model before touching the native adapter
+
+The companion [synthetic completion-policy fixture](completion-policy-fixture.cpp) and [invariant probe](completion-policy-invariant-probe.cpp) isolate a lesson from ProofRunKit development: distinguish root exit, known exit code, owned-resource settlement, deadline evidence, and the final outcome. A settled resource receipt can coexist with a failed or unknown operation; it does not confer permission to retry. A nonzero root exit can be verified without being a passing test. Unobserved evidence and contradictory observations must remain HOLD rather than being filled in from assumptions.
+
+Both files are standalone educational C++17. The probe includes the unchanged model and enumerates every combination of its defined finite observation enums, a deadline flag and two illustrative diagnostic codes (0 and 7). It checks independent outcome invariants and the number of verified-root outcomes; the other category counts are observations, not a complete independently authored truth table. Neither example launches or controls a process, calls Windows APIs, reads ownership data, changes deadlines, or determines whether a real adapter may run.
+
+```sh
+c++ -std=c++17 -Wall -Wextra -Wpedantic -Werror -O0 -g completion-policy-fixture.cpp -o policy-debug
+./policy-debug
+c++ -std=c++17 -Wall -Wextra -Wpedantic -Werror -O3 -DNDEBUG completion-policy-fixture.cpp -o policy-release
+./policy-release
+c++ -std=c++17 -Wall -Wextra -Wpedantic -Werror -O0 completion-policy-invariant-probe.cpp -o probe-debug
+./probe-debug
+c++ -std=c++17 -Wall -Wextra -Wpedantic -Werror -O3 -DNDEBUG completion-policy-invariant-probe.cpp -o probe-release
+./probe-release
+```
+
+Actual direct Linux x86-64 GCC 14.2 runs in both configurations passed 40 named model checks and 230,400 synthetic observations; 2 verified-root, 20 refused-start, 14 deadline-settled, 230,346 HOLD and 18 pending outcomes were observed in each probe. Independent review and reruns reproduced these results. This is a model-level test, not a Windows production-adapter qualification, real process result, proof of correct OS observations, or permission to change a safety gate. The actual process collector, lifecycle and cleanup contract need their own native tests.

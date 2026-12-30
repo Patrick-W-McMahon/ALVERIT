@@ -24,7 +24,7 @@ This directory is intended for concise task-oriented tutorials, not a gallery of
 - [Diagnose security-product interruptions during builds and tests](workflow/diagnose-security-product-build-interruptions.md) — separate startup and test timing, correlate security events, preserve safeguards; illustrative cases only.
 
 - [Own allocations and resources through failure and shutdown](memory/ownership-failure-shutdown.md) — paired ownership, partial failure, orderly worker teardown and leak evidence; illustrative cases only.
-- [Interpret Windows Job Object accounting correctly](workflow/windows-job-accounting.md) — scoped Windows synthetic normal/failure/timeout controls verified; no nested build or product claim.
+- [Interpret Windows Job Object accounting correctly](workflow/windows-job-accounting.md) — scoped Windows synthetic controls and Linux C++17 policy model (40 named checks plus 230,400 synthetic observations); no nested build or product claim.
 
 - [Verify typed toolchain-cache metadata](workflow/verify-toolchain-cache-metadata.md) — C++17 exact synthetic key, type and value checks; 33 verified GCC/Linux Debug and 33 Release outcomes.
 
