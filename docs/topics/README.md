@@ -19,6 +19,8 @@ Prefer a proven stable formulation, explicit bounds and verification before tuni
 
 - [Bound numerical work before committing a result](../../tutorials/numerics/bounded-numerical-work.md): logical work and payload budgets, finite arithmetic, cooperative cancellation and unchanged output on refusal.
 
+- [Accumulate shared-parent gradient edges without partial writes](../../tutorials/numerics/accumulate-shared-gradient-edges.md): preserve repeated parent edges, finite computed intermediates, explicit rounding and transaction rollback; scoped synthetic native checks.
+
 ## Allocation and performance
 
 - [Check allocation-size arithmetic before committing an output](../../tutorials/c/checked-size-arithmetic.md): checked count and byte extent arithmetic with unchanged failure output.

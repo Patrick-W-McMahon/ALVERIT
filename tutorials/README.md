@@ -17,6 +17,8 @@ This directory is intended for concise task-oriented tutorials, not a gallery of
 
 - [Bound numerical work before committing a result](numerics/bounded-numerical-work.md) — checked work and payload admission, finite narrowing and transactional numerical output; hand-checked illustrative cases only.
 
+- [Accumulate shared-parent gradient edges without partial writes](numerics/accumulate-shared-gradient-edges.md) — C++17 bounded scalar adjoint transaction; 20 verified Linux Debug and Release checks each, two calibrated negative controls.
+
 - [Diagnose security-product interruptions during builds and tests](workflow/diagnose-security-product-build-interruptions.md) — separate startup and test timing, correlate security events, preserve safeguards; illustrative cases only.
 
 - [Own allocations and resources through failure and shutdown](memory/ownership-failure-shutdown.md) — paired ownership, partial failure, orderly worker teardown and leak evidence; illustrative cases only.
