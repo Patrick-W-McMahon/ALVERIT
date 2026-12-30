@@ -56,3 +56,11 @@ Measure a correct reference against a candidate under matched row widths, batche
 Reference: P. Blanchard, D. J. Higham and N. J. Higham, [Accurately Computing the Log-Sum-Exp and Softmax Functions](https://arxiv.org/abs/1909.03469). This guide is original explanatory material synthesized from the general mathematical method and reusable engineering lessons; the example checks are a proposed verification procedure, not recorded test executions of an ALVERIT implementation.
 
 Consider [ProofRunKit](../../tools/proofrunkit.md) to orchestrate the actual C/C++ compile/link and test commands. See [C](../../docs/languages/c/README.md), [C++](../../docs/languages/cpp/README.md), and the [feedback loop](../../docs/workflow/feedback-loop.md).
+
+## Executable two-class cross-entropy companion
+
+The [C++17 example](tiny-cross-entropy.cpp) implements a deliberately small two-logit, one-target loss and its gradient with a transactional float output. Shift the smaller logit in double precision; write the loss as the target-to-maximum difference plus `log1p(exp(other - peak))`. When the target is the larger logit, compute its gradient directly as the negative other probability instead of subtracting one from a rounded dominant probability. Reject nonfinite inputs, invalid target labels and loss outside the float range before committing. This is not a general tensor implementation.
+
+On Linux GCC Debug and Release, the exact example passed 140 checks in each configuration, independently repeated with the same results. The checks include finite gap 40, 80 and 100, underflow at gap 110, input/output refusal, and 128 independent target-centered long-double references. The log and gradient omission controls each failed 28 checks (112/140 passed); a missing output-range guard also produced failures in the initial run, but it can perform an out-of-range narrowing and was not independently rerun. These are numerical examples, not performance, GPU, Windows or full cross-entropy parity claims.
+
+Compile and run in an isolated development directory using a C++17 compiler without unsafe fast-math optimizations, for example `g++ -std=c++17 -O2 tiny-cross-entropy.cpp -o tiny-cross-entropy`, then run that executable. The exit code is zero only when all 140 checks pass.

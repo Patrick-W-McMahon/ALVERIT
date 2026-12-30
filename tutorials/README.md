@@ -4,7 +4,7 @@ This directory is intended for concise task-oriented tutorials, not a gallery of
 
 ## Available tutorials
 
-- [Stable softmax and gradient verification](numerics/stable-softmax.md) — numerical reasoning and a concrete verification recipe; no bundled executable or performance claim.
+- [Stable softmax and gradient verification](numerics/stable-softmax.md) — numerical reasoning and a two-class C++17 cross-entropy companion (140 Linux checks each Debug and Release); no performance claim.
 - [Revision-bound detached UI drafts](architecture/revision-bound-detached-ui-drafts.md) — one owner, coherent snapshots and transactional commit; C++17 session/revision example: 29 Linux Debug/Release checks each, three defect controls.
 - [Skip idle callback snapshots without changing dispatch semantics](cpp/allocation-free-idle-dispatch.md) — C++17 scoped allocation counters with calibrated reference and verified active/exception controls.
 - [Check allocation-size arithmetic before committing an output](c/checked-size-arithmetic.md) — C17 checked multiplication/addition and transactional output, with 32 verified boundary checks.
