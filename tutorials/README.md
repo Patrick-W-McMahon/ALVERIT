@@ -4,6 +4,7 @@ This directory is intended for concise task-oriented tutorials, not a gallery of
 
 ## Available tutorials
 
+- [Preflight script-facing runtime capabilities](cpp/runtime-capability-preflight.md) - C++20 bounded compatibility admission, 1,054 verified synthetic checks per Debug/Release and an older-minor defect control; no actual runtime or authorization claim.
 - [Preserve small differences between large rounded products](numerics/compensated-product-difference.md) - C++17 compensated FMA example, 8,217 independently verified checks each Debug/Release.
 - [Stable softmax and gradient verification](numerics/stable-softmax.md) — numerical reasoning and a two-class C++17 cross-entropy companion (140 Linux checks each Debug and Release); no performance claim.
 - [Revision-bound detached UI drafts](architecture/revision-bound-detached-ui-drafts.md) — one owner, coherent snapshots and transactional commit; C++17 session/revision example: 29 Linux Debug/Release checks each, three defect controls.
