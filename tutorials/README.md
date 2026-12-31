@@ -4,6 +4,8 @@ This directory is intended for concise task-oriented tutorials, not a gallery of
 
 ## Available tutorials
 
+- [Compute ceiling division of a size without unsigned wrap](c/checked-ceiling-division.md) — portable C17/C++17 checked size arithmetic, transactional output, 69,647 verified checks in six modes and three defect controls per language.
+
 - [Convert validated UTF-8 path text in C++20](cpp/validated-utf8-filesystem-path.md) — bounded byte admission and explicit encoding conversion; 24 Linux Debug/Release/UBSan checks each and three defect controls; no filesystem access or Windows claim.
 
 - [Preflight script-facing runtime capabilities](cpp/runtime-capability-preflight.md) - C++20 bounded compatibility admission, 1,054 verified synthetic checks per Debug/Release and an older-minor defect control; no actual runtime or authorization claim.
