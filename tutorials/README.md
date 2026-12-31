@@ -17,6 +17,7 @@ This directory is intended for concise task-oriented tutorials, not a gallery of
 - [Bound small UI ranges, clipping and machine labels](cpp/bounded-ui-admission.md) - C++17 allocation-free helpers, 30,460 synthetic boundary/reference scenarios each Debug and Release plus original regressions.
 - [Sort 2D sprites using finite foot-depth keys](cpp/finite-foot-depth-order.md) - C++17 bounded deterministic ordering; 37 verified Linux Debug/Release checks each and three deliberate defect controls.
 - [Select an exact pixel palette](cpp/exact-palette-selection.md) — C++17 immutable source, exact keys, alpha preservation and transactional output; 20 verified Linux Debug/Release checks each and three defect controls.
+- [Verify visible UI outcomes, not only hit targets](cpp/ui-visible-evidence.md) — C++17 synthetic pixel and hit evidence with 36 checks per mode and three calibrated defect controls.
 - [Verify scope-bound resource lifetime with RAII](cpp/verify-scope-bound-resource-lifetime.md) — C++17 move-only resource ownership, six verified positive cases and a calibrated exception-path regression.
 - [Join an owned worker before releasing its borrowed state](cpp/joined-worker-ownership.md) — C++17 deterministic join and partial construction; ten case executions across ordinary and ASan/UBSan WSL configurations.
 
